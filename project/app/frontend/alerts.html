@@ -1,0 +1,60 @@
+{% extends 'core.html' %}
+{% block content %}
+    <link rel="stylesheet" href="static/alerts.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <table id="anomalies-dashboard">
+        <thead>
+            <tr>
+                <!-- dynamic in js -->
+            </tr>
+        </thead>
+        <tbody>
+            <!-- dynamic in js -->
+        </tbody>
+    </table>
+    <div id="validate-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">x</span>
+            <form id="validate-form">
+                <h1>Validation Window</h1>
+    
+                <div class="validation-row">
+                    <div class="input">
+                        <label for="machine-id"><strong>Machine ID:</strong></label>
+                        <input type="text" id="machine-id" disabled>
+                    </div>
+                    <div class="input">
+                        <label for="component"><strong>Component:</strong></label>
+                        <input type="text" id="component" disabled>
+                    </div>
+                </div>
+    
+                <div class="validation-row">
+                    <div class="input">
+                        <label for="anomaly-date"><strong>Date:</strong></label>
+                        <input type="text" id="anomaly-date" disabled>
+                    </div>
+                    <div class="input">
+                        <label for="validation-options"><strong>Validation Option:</strong></label>
+                        <select id="validation-options">
+                            <option value="validated">validated</option>
+                            <option value="ignored">ignored</option>
+                        </select>
+                    </div>
+                </div>
+    
+                <div class="input center">
+                    <label for="validation-date"><strong>Select a Date:</strong></label>
+                    <input type="date" id="validation-date">
+                </div>
+    
+                <button id="validate-button" class="btn">Submit</button>
+            </form>
+        </div>
+    </div>
+    
+    
+
+    <script type="module" src="js/alerts.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+{% endblock %}

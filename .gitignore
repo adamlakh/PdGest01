@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+final_compacted_copy.xlsx
+db.sqlite3
+db.sqlite3-shm
+db.sqlite3-wal
+node_modules
+dataset.xlsx
+real_time.xlsx
+config.txt

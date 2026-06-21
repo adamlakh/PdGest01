@@ -1,0 +1,33 @@
+{% extends 'core.html' %}
+{% block content %}
+    <link rel="stylesheet" href="static/charts.css" />
+
+    <div id="controls" style="display: none;">
+        <label id="target_id">Select Machine</label>
+        <select id="target_id_dropdown"></select>
+    </div>
+    
+    <div id="chart-container"></div>
+    <div id="checkbox-container">
+            <!-- dynamic checkboxes -->
+    </div>
+
+    <div id="slider-range"></div>
+
+    <!-- Tooltip div for anomaly hover -->
+    <div id="tooltip" style="position: absolute; display: none; background: white; border: 1px solid black; padding: 5px; border-radius: 4px; pointer-events: none;"></div>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <div id="config-section" style="margin-bottom: 20px;">
+        <h3>Configuration</h3>
+        <label for="config-upload">upload your configuration file (.txt):</label>
+        <input type="file" id="config-upload" accept=".txt" />
+        <label for="dataset-upload">upload your dataset (.xlsx):</label>
+        <input type="file" id="dataset-upload" accept=".xlsx, .xls" />
+
+        <button type="submit" id="data-submit" class="btn">submit</button>
+    </div>
+    
+    <script type="module" src="js/charts.js"></script>
+{% endblock %}
+
