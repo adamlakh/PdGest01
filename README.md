@@ -1,4 +1,4 @@
-# PdGest — Predictive Maintenance Dashboard
+# PdGest - Predictive Maintenance Dashboard
 
 This was my first real software engineering project at university (Bachelor's, INFOB318), built for a real client over a full semester. It's a full-stack web app (FastAPI + JS/d3.js) for visualizing real-time industrial data and flagging anomalies for predictive maintenance.
 
